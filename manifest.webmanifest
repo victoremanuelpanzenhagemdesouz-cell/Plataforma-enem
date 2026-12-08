@@ -1,0 +1,19 @@
+{
+  "name": "Prisma ENEM",
+  "short_name": "Prisma",
+  "description": "Organize seus estudos para o ENEM com clareza e autonomia.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ed",
+  "theme_color": "#cf6049",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
